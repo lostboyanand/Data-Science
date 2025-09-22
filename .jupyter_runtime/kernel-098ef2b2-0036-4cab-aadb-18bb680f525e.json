@@ -1,0 +1,13 @@
+{
+  "shell_port": 63376,
+  "iopub_port": 63377,
+  "stdin_port": 63378,
+  "control_port": 63380,
+  "hb_port": 63379,
+  "ip": "127.0.0.1",
+  "key": "5efc33fe-f5f0e17e91769ca44d3ae950",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "sumit",
+  "jupyter_session": "C:\\Users\\2308534\\Videos\\Data Science\\measureofvariablity.ipynb"
+}

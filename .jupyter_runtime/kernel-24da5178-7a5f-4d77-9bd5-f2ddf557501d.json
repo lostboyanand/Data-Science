@@ -1,0 +1,13 @@
+{
+  "shell_port": 62500,
+  "iopub_port": 62501,
+  "stdin_port": 62502,
+  "control_port": 62504,
+  "hb_port": 62503,
+  "ip": "127.0.0.1",
+  "key": "d629d19c-223fed264238fdfa42a852ba",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "C:\\Users\\2308534\\Videos\\Data Science\\statistics.ipynb"
+}

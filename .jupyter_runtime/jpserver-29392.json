@@ -1,0 +1,13 @@
+{
+  "base_url": "/",
+  "hostname": "localhost",
+  "password": false,
+  "pid": 29392,
+  "port": 8888,
+  "root_dir": "C:\\Users\\2308534\\Videos\\Data Science",
+  "secure": false,
+  "sock": "",
+  "token": "98f7af441e7f1d076124e983e2f0efe296789bc135d6a6b8",
+  "url": "http://localhost:8888/",
+  "version": "2.17.0"
+}
